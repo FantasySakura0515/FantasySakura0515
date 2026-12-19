@@ -50,6 +50,7 @@
 | **Tools** | Git · GitHub · VS Code · Linux · Claude Code · Notion |
 
 ## Honors and Awards
+- `2026` 全國 AI 專題創意競賽 — **第二名** (一般專題組)
 - `2026` InnoServe資訊應用服務創新競賽 — **第一名** (AI工具運用組)
 - `2026` InnoServe資訊應用服務創新競賽 — **第一名** (Microsoft AI及Data生態系應用組)
 - `2026` InnoServe資訊應用服務創新競賽 — **第三名** (資安應用組)
